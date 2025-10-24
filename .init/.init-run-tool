@@ -1,0 +1,4 @@
+{
+    "command": "dotnet run --urls \"http://<host>:<port>\"",
+    "working_directory": "/home/kavia/workspace/code-generation/microsoft-graph-call-and-meeting-assistant-23341-23350/calls_online_meetings_bot_backend"
+}
